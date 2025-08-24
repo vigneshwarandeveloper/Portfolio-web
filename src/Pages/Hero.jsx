@@ -4,7 +4,6 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import avatar from "../assets/sample-2.jpg"
 import { Typewriter } from 'react-simple-typewriter';
 
-
 const Hero = () => {
     return (
         <section className="bg-white dark:bg-gray-900 min-h-screen flex items-center justify-center text-center px-4" id='/'>
@@ -44,7 +43,7 @@ const Hero = () => {
                             GitHub
                         </a>
                         <a
-                            href="https://www.linkedin.com/in/vigneshwaran-m-626894282/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            href="https://www.linkedin.com/in/vigneshwaran-m-626894282/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center px-5 py-3 text-white bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 rounded-md transition-all duration-300 hover:scale-105"
@@ -55,31 +54,42 @@ const Hero = () => {
                     </div>
                 </motion.div>
 
-                {/* Animated Wavy Image - Right Side */}
+                {/* Animated Wavy Blob with Avatar */}
                 <motion.div
                     className="relative w-64 h-64 md:w-80 md:h-80 lg:order-2 hidden md:block"
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ duration: 1 }}
                 >
-
-                    <motion.path
-                        fill="#3b82f6"
-                        d="M47.8,-58.5C61.7,-46.4,72.6,-30.8,75.7,-13.5C78.9,3.8,74.4,22.9,64.3,37.6C54.2,52.3,38.5,62.7,21.5,67.6C4.5,72.5,-13.9,71.8,-28.3,63.2C-42.7,54.6,-53.1,38,-60.4,20.9C-67.7,3.8,-71.9,-13.8,-65.7,-29.2C-59.5,-44.7,-42.9,-57.9,-25.1,-67.4C-7.4,-77,-3.7,-82.8,9.3,-91.1C22.3,-99.5,44.7,-110.6,47.8,-58.5Z"
-                        transform="translate(100 100)"
-                    />
+                    <motion.svg
+                        viewBox="0 0 200 200"
+                        xmlns="http://www.w3.org/2000/svg"
+                        className="absolute inset-0 w-full h-full"
+                    >
+                        {/* <motion.path
+                            fill="#3b82f6"
+                            d="M47.8,-58.5C61.7,-46.4,72.6,-30.8,75.7,-13.5C78.9,3.8,74.4,22.9,64.3,37.6C54.2,52.3,38.5,62.7,21.5,67.6C4.5,72.5,-13.9,71.8,-28.3,63.2C-42.7,54.6,-53.1,38,-60.4,20.9C-67.7,3.8,-71.9,-13.8,-65.7,-29.2C-59.5,-44.7,-42.9,-57.9,-25.1,-67.4C-7.4,-77,-3.7,-82.8,9.3,-91.1C22.3,-99.5,44.7,-110.6,47.8,-58.5Z"
+                            transform="translate(100 100)"
+                            initial={{ scale: 0.9 }}
+                            animate={{ scale: 1.1 }}
+                            transition={{
+                                repeat: Infinity,
+                                repeatType: "reverse",
+                                duration: 4,
+                                ease: "easeInOut"
+                            }}
+                        /> */}
+                    </motion.svg>
 
                     <img
                         src={avatar}
                         alt="Vigneshwaran"
-                        className="relative w-full h-full object-cover rounded-full border-4 border-white shadow-xl z-10 "
+                        className="relative w-full h-full object-cover rounded-full border-4 border-white shadow-xl z-10"
                     />
                 </motion.div>
 
             </div>
-
-        </section >
-
+        </section>
     );
 };
 
