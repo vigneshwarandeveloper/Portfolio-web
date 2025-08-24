@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import about from "../assets/about.jpg";
+import about from "../assets/about.jpg";   // ✅ correct
 import TechPage from "../Pages/TechPage";
 
 const About = () => {
