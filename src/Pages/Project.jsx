@@ -1,15 +1,15 @@
 import React from "react";
 import { motion } from "framer-motion";
-import Project_1 from "../assets/Project-1.png";
+import Project_1 from "../assets/color-picker.png";
 import Project_2 from "../assets/Project-2.png";
 import Project_3 from "../assets/Project-3.png";
 
 const projects = [
     {
-        title: "⛅ React Weather App",
-        description: "A modern and responsive weather application built with React, Vite, and Tailwind CSS. It fetches real-time weather data using the Fetch API and allows users to search for any city. The app features a clean UI with a dark mode toggle for enhanced user experience across different lighting conditions.",
+        title: "🎨 Custom Color Picker",
+        description: "A lightweight React + Vite project that lets users customize the look and feel of a website by selecting their own accent color.",
         image: Project_1,
-        link: "#"
+        link: "https://superb-nasturtium-a4ee09.netlify.app/"
     },
     {
         title: "Unsplash Images",
